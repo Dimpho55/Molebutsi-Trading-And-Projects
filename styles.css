@@ -43,7 +43,12 @@ img {
   top: 0;
   z-index: 20;
   background: rgba(255, 255, 255, 0.97);
-  border-bottom: 1px solid rgba(95, 127, 97, 0.12);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.07);
+  backdrop-filter: blur(12px);
+}
+
+.header-grid {
+  display: grid;
   grid-template-columns: auto 1fr;
   gap: 1rem;
   align-items: center;
@@ -85,7 +90,15 @@ img {
   object-fit: contain;
   background: #ffffff;
   padding: 0.35rem;
-  border: 1px solid rgba(95, 127, 97, 0.15);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.brand-subtitle {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
 .site-nav {
   display: flex;
   justify-content: flex-end;
@@ -307,31 +320,34 @@ img {
 .service-card,
 .gallery-card,
 .about-highlight,
-.contact-form,
-.stat-card,
-.profile-card,
-.details-card {
-  position: relative;
-  overflow: hidden;
-  background: #ffffff;
-  border: 1px solid rgba(125, 165, 117, 0.18);
-  border-radius: 24px;
-  box-shadow: 0 18px 36px rgba(95, 127, 97, 0.08);
-  background-clip: padding-box;
-}
+  .contact-form,
+  .stat-card,
+  .profile-card,
+  .details-card {
+    position: relative;
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    box-shadow: var(--shadow);
+    padding: 2rem;
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+  }
 
-.service-card::before,
-.gallery-card::before,
-.stat-card::before,
-.profile-card::before,
-.details-card::before,
-.contact-form::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, rgba(125, 165, 117, 0.3), rgba(125, 165, 117, 0.7));
-  pointer-events: none;
-}
+  .service-card::before,
+  .gallery-card::before,
+  .stat-card::before,
+  .profile-card::before,
+  .details-card::before,
+  .contact-form::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(125, 165, 117, 0.3), rgba(125, 165, 117, 0.7));
+    pointer-events: none;
+  }
 
   .service-card h3,
   .about-highlight h3,
@@ -402,9 +418,6 @@ img {
     padding: 1.5rem;
     line-height: 1.4;
     font-weight: 700;
-    border: 1px solid rgba(125, 165, 117, 0.28);
-    box-shadow: 0 12px 24px rgba(95, 127, 97, 0.08);
-    background-color: transparent;
   }
 
   .gallery-card::before {
@@ -440,8 +453,7 @@ img {
   }
 
   .contact-copy--office {
-    background-image: linear-gradient(180deg, rgba(95, 127, 97, 0.55), rgba(125, 165, 117, 0.85)), url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80');
-    border: 1px solid rgba(125, 165, 117, 0.28);
+    background-image: linear-gradient(180deg, rgba(95, 127, 97, 0.45), rgba(125, 165, 117, 0.75)), url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1200&q=80');
   }
 
   .contact-copy--office .eyebrow,
@@ -452,8 +464,7 @@ img {
   }
 
   .contact-form--message {
-    background-image: linear-gradient(180deg, rgba(95, 127, 97, 0.45), rgba(125, 165, 117, 0.8)), url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80');
-    border: 1px solid rgba(125, 165, 117, 0.28);
+    background-image: linear-gradient(180deg, rgba(15, 23, 42, 0.4), rgba(15, 23, 42, 0.7)), url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80');
   }
 
   .contact-form--message input,
@@ -462,15 +473,15 @@ img {
   }
 
   .stat-card {
-    background-image: linear-gradient(180deg, rgba(95, 127, 97, 0.35), rgba(125, 165, 117, 0.75)), url('https://images.unsplash.com/photo-1472220625704-91e1462799b2?auto=format&fit=crop&w=1200&q=80');
+    background-image: linear-gradient(180deg, rgba(15, 23, 42, 0.3), rgba(15, 23, 42, 0.7)), url('https://images.unsplash.com/photo-1472220625704-91e1462799b2?auto=format&fit=crop&w=1200&q=80');
   }
 
   .profile-card {
-    background-image: linear-gradient(180deg, rgba(95, 127, 97, 0.35), rgba(125, 165, 117, 0.75)), url('https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1200&q=80');
+    background-image: linear-gradient(180deg, rgba(15, 23, 42, 0.3), rgba(15, 23, 42, 0.7)), url('https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1200&q=80');
   }
 
   .details-card {
-    background-image: linear-gradient(180deg, rgba(95, 127, 97, 0.35), rgba(125, 165, 117, 0.75)), url('https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=80');
+    background-image: linear-gradient(180deg, rgba(15, 23, 42, 0.3), rgba(15, 23, 42, 0.7)), url('https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=80');
   }
 }
 
@@ -514,7 +525,11 @@ img {
 .contact-form textarea {
   width: 100%;
   padding: 1rem 1.1rem;
-    border: 1px solid rgba(95, 127, 97, 0.16);
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  border-radius: 16px;
+  font: inherit;
+  color: var(--text);
+  background: #f9fafb;
 }
 
 .contact-form input:focus,
