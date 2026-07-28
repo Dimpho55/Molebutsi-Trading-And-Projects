@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Services | Molebutsi Trading & Projects</title>
   <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <meta name="theme-color" content="#7da575" />
 </head>
 <body>
   <header class="site-header">
@@ -16,7 +18,7 @@
           <p class="brand-subtitle">Construction & Catering | Polokwane</p>
         </div>
       </div>
-      <button class="menu-toggle" aria-label="Toggle navigation menu">Menu</button>
+      <button class="menu-toggle" aria-label="Toggle navigation menu"><span class="menu-icon" aria-hidden="true"></span></button>
       <nav class="site-nav" aria-label="Primary navigation">
         <a href="index.html">Home</a>
         <a href="services.html" class="active">Services</a>
@@ -28,12 +30,26 @@
   <main>
     <section class="section section--services">
       <div class="container">
-        <div class="section-heading">
+        <div class="section-heading reveal">
           <p class="eyebrow">Services</p>
           <h2>Professional construction and catering services tailored for your needs</h2>
           <p>We deliver every project with a focus on quality, safety and client communication. Choose from core construction, catering, maintenance and support offerings designed for Polokwane businesses and communities.</p>
         </div>
-        <div class="service-grid">
+        <div class="banner-grid reveal">
+          <article class="banner-card" style="background-image: url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=60&fm=webp');">
+            <div class="card-copy">
+              <h3>Construction sites executed well</h3>
+              <p>Skilled teams, quality workmanship and efficient project support.</p>
+            </div>
+          </article>
+          <article class="banner-card" style="background-image: url('https://images.unsplash.com/photo-1498654896293-37aacf113fd9?auto=format&fit=crop&w=1200&q=60&fm=webp');">
+            <div class="card-copy">
+              <h3>Event catering with polished presentation</h3>
+              <p>Beautifully arranged food for corporate and private gatherings.</p>
+            </div>
+          </article>
+        </div>
+        <div class="service-grid reveal">
           <article class="service-card service-card--construction service-card--general">
             <h3>General Building Construction</h3>
             <p>From residential to commercial builds, our team manages projects with precision, structure and compliance.</p>
@@ -81,7 +97,7 @@
     <div class="container footer-content">
       <div>
         <p class="footer-title">Molebutsi Trading & Projects Pty Ltd</p>
-        <p>Reg. 2026/579932/07 | CEO: Mothiba Bernedict Chuene</p>
+        <p>Reg. 2026/579932/07 | Trusted construction and catering in Polokwane</p>
       </div>
       <div class="footer-social">
         <a href="mailto:info@molebutsi.co.za">Email</a>
